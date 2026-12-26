@@ -1,0 +1,26 @@
+## Homepage
+
+The homepage will contain the following:
+
+* Authentication (login/sign up)
+* country picker.
+### Country-Specific Page
+
+* Integrates Translation API
+* Contains category picker, with a table for each category and the number of apps in it.
+
+### Category-Specific Page
+
+* For each category, there will be a search option, as well as a list of apps associated with it displayed as clickable links.
+
+### Per-app Page
+
+* a table containing a summary for the specific attributes of the app:
+  * number of issues
+  * number of reports submitted 
+  * Most common accessibility flaw (e.g. cognitive, blind, etc.)
+
+
+
+
+
